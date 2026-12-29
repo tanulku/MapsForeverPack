@@ -5,5 +5,5 @@
 -- data into the loaded map addon(s). Without this pack, they do not appear.
 
 MapsForeverDungeonMaps = {
-  version = "1.0.0",
+  version = "@project-version@",
 }

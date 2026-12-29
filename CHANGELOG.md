@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 - Title Color, Dynamic Version & CI (2026-12-29)
+
+### Changed & Tooling
+- **Title Color (`maps-forever-pack.toc`):** Unified suffix color to Forever gold (`|cffd93a3aMaps|r |cffe7c45bForever - Dungeon Map Pack|r`).
+- **Dynamic Version (`Core.lua`):** Replaced hardcoded `version = "1.0.0"` with `version = "@project-version@"`.
+- Added `.luacheckrc`, `.github/workflows/ci.yml`, and updated `.pkgmeta` ignores.
+
 ## 1.0.1 - Multi-Addon Support & Hygiene (2026-12-29)
 
 ### Changed
