@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 - Multi-Addon Support & Hygiene (2026-12-29)
+
+### Changed
+- **OptionalDeps & Docs (`maps-forever-pack.toc`, `Core.lua`, `Data.lua`, `README.md`):** Updated `OptionalDeps` to `MapsForever, SpotForever, ArsenalForever` and refreshed descriptions to document support for all three addons.
+- **Login Cleanup (`Data.lua`):** Unregisters `ADDON_LOADED`/`PLAYER_LOGIN` at `PLAYER_LOGIN` if no compatible map addon is installed.
+- **Repo Hygiene:** Cleared mode-only dirty state (`core.filemode = false`, `100644`) and upgraded CI to `actions/checkout@v5`. All 13 custom hand-drawn map textures remain untouched.
+
 ## 1.0.0 - Initial release (2026-12-28)
 
 Optional dungeon map pack for **Maps Forever** (*World of Warcraft: Forever*, `Interface: 16001`), providing custom dungeon artwork and data that register into Maps Forever automatically while installed.
