@@ -1,6 +1,6 @@
 # Maps Forever Pack
 
-The separate add-on that carries the 9 Forever dungeon maps and data for Maps Forever, by tanulku.
+The separate add-on that carries 9 custom dungeon maps (8 Forever dungeons and Zul'Farrak) and data for Maps Forever, by tanulku.
 
 The base add-on stays light: the 9 dungeons below live here, with their custom maps and boss data. They appear in Maps Forever only while this pack is installed.
 

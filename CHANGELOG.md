@@ -1,0 +1,19 @@
+# Changelog
+
+## 1.0.0 - Initial release (2026-12-28)
+
+Optional dungeon map pack for **Maps Forever** (*World of Warcraft: Forever*, `Interface: 16001`), providing custom dungeon artwork and data that register into Maps Forever automatically while installed.
+
+### Added
+- **9 Custom-Map Dungeons (13 Floors, 72 Bosses, 14 Rares):**
+  - **Alcaz Prison** (2 floors)
+  - **Blackmaw Hold** (2 floors)
+  - **Excavation Site: Wetlands** (1 floor)
+  - **Krol'dok Stronghold** (1 floor)
+  - **Ruins of Lordaeron** (1 floor)
+  - **The Drowned City** (2 floors)
+  - **The Hall of Thanes** (1 floor)
+  - **The Shaper's Terrace** (2 floors)
+  - **Zul'Farrak** (1 floor)
+- **World-Map Entrance Integration (`Data.lua`):** Registers 10 world-map dungeon entrance pins and dungeon metadata into Maps Forever via `MapsForever_RegisterPackDungeons`, with automatic `ADDON_LOADED` / `PLAYER_LOGIN` retry if load order varies.
+- **Packaging (`.pkgmeta`, `.github/workflows/release.yml`):** Packaged as `maps-forever-pack/` for *WoW Forever* (`Interface: 16001`) via BigWigs packager workflow.
