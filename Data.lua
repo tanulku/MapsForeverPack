@@ -1,8 +1,8 @@
 -- Maps Forever - Dungeon Map Pack: dungeon data for the nine custom-map
 -- dungeons. Artwork and data live together in this pack: Media/ carries
 -- the map art, this file carries the coordinates, rooms and entrance
--- pins, and it registers all of it into Maps Forever at load. Without
--- this pack, Maps Forever never sees these dungeons at all.
+-- pins, and it registers all of it into Maps Forever, Spot Forever, and
+-- Arsenal Forever at load. Without this pack, those dungeons do not appear.
 
 local DUNGEONS = {
   {
@@ -504,12 +504,14 @@ local function TryRegister()
 end
 
 if not TryRegister() then
-  -- Maps Forever has not loaded yet (load order is only a hint): retry
-  -- once addons finish loading. Registration is idempotent.
+  -- No compatible map addon has loaded yet (load order is only a hint):
+  -- retry as addons load, then unregister at PLAYER_LOGIN if none is installed.
   local retry = CreateFrame("Frame")
   retry:RegisterEvent("ADDON_LOADED")
   retry:RegisterEvent("PLAYER_LOGIN")
-  retry:SetScript("OnEvent", function(self)
-    if TryRegister() then self:UnregisterAllEvents() end
+  retry:SetScript("OnEvent", function(self, event)
+    if TryRegister() or event == "PLAYER_LOGIN" then
+      self:UnregisterAllEvents()
+    end
   end)
 end

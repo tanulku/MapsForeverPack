@@ -1,14 +1,18 @@
 # Maps Forever Pack
 
-The separate add-on that carries 9 custom dungeon maps (8 Forever dungeons and Zul'Farrak) and data for Maps Forever, by tanulku.
+The separate add-on that carries 9 custom dungeon maps (8 Forever dungeons and Zul'Farrak) and data for Maps Forever, Spot Forever (`v1.1.0+`), and Arsenal Forever (`v1.4.0+`), by tanulku.
 
-The base add-on stays light: the 9 dungeons below live here, with their custom maps and boss data. They appear in Maps Forever only while this pack is installed.
+The base add-ons stay light: the 9 dungeons below live here, with their custom maps and boss data. They appear in Maps Forever, Spot Forever, and Arsenal Forever only while this pack is installed.
 
 ## Requires
 
-Maps Forever: https://github.com/tanulku/MapsForever
+At least one of:
 
-Install Maps Forever first. This pack does nothing on its own.
+- Maps Forever: https://github.com/tanulku/MapsForever
+- Spot Forever (`v1.1.0+`): https://github.com/tanulku/SpotForever
+- Arsenal Forever (`v1.4.0+`): https://github.com/tanulku/ArsenalForever
+
+Install at least one of those add-ons first. This pack does nothing on its own.
 
 ## The 9 dungeons
 
