@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: |cffd93a3aMaps|r |cffe7c45bForever|r - Dungeon Map Pack
+## Notes: Optional custom dungeon artwork and data for Maps Forever. The nine custom dungeons it covers appear in Maps Forever only while this pack is installed.
+## Author: tanulku
+## Version: 1.0.0
+## IconTexture: Interface\AddOns\maps-forever-pack\Media\icon
+## OptionalDeps: MapsForever
+
+Core.lua
+Data.lua
